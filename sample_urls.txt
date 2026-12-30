@@ -1,0 +1,17 @@
+# PhishShield sample URLs — all safe/documentation examples.
+# Fake brands use .example / documentation IPs (RFC 5737). No real malicious links.
+# Legit-looking (expect LOW):
+https://www.paypal.com/login
+https://www.apple.com/shop
+https://github.com/Juliaa50/home-soc-lab
+https://www.wikipedia.org/wiki/Phishing
+# Suspicious (expect MEDIUM/HIGH):
+https://bit.ly/3xYzAbc
+http://example-bank-login.xyz/verify
+# Obvious phishing patterns (expect HIGH/CRITICAL):
+https://paypal.secure-login-verify.example.com/account/update
+https://paypa1-secure-login.example.xyz/verify/password
+http://203.0.113.7/login/verify-account
+https://www.paypal.com@evil.example.net/login
+https://apple-id-verify.example.top/unlock/account
+https://microsoft-office365-login.example.click/secure/update
